@@ -1,0 +1,5 @@
+{
+  "name": "agentic-fd817bef",
+  "buildCommand": "next build",
+  "outputDirectory": ".next"
+}
